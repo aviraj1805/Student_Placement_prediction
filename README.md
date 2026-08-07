@@ -1,0 +1,2 @@
+# Student_Placement_prediction
+Logistic Regression
